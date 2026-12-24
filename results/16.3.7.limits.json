@@ -1,0 +1,27 @@
+{
+  "cachedParents": {
+    "status": 200,
+    "upstream": {
+      "contentTypes": 2,
+      "draft": {
+        "a": 2
+      },
+      "published": {},
+      "draftTotal": 2,
+      "publishedTotal": 0,
+      "total": 4
+    }
+  },
+  "routeHandler": {
+    "status": 200,
+    "body": "{\"titles\":[\"PUB:a:v2\",\"PUB:a:v2\"]}",
+    "upstream": {
+      "contentTypes": 0,
+      "draft": {},
+      "published": {},
+      "draftTotal": 0,
+      "publishedTotal": 0,
+      "total": 0
+    }
+  }
+}

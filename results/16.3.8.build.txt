@@ -1,0 +1,40 @@
+▲ Next.js 16.3.8 (Turbopack)
+✓ Running next.config.mjs took 9ms
+- Cache Components enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1391ms
+  Running TypeScript ...
+  Finished TypeScript in 9ms ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/18) ...
+  Generating static pages using 11 workers (4/18) 
+  Generating static pages using 11 workers (8/18) 
+  Generating static pages using 11 workers (13/18) 
+✓ Generating static pages using 11 workers (18/18) in 501ms
+  Finalizing page optimization ...
+
+Route (app)                    Revalidate  Expire
+┌ ○ /_not-found
+├ ƒ /api/draft/disable
+├ ƒ /api/draft/enable
+├ ○ /api/limits/route-handler         15m      1y
+├ ƒ /api/revalidate
+├ ◐ /control-global-map
+├ ◐ /control-key-collision
+├ ◐ /control-no-dedupe
+├ ○ /fetch-memo
+├ ○ /limits/cached-parents            15m      1y
+├ ○ /nested                           15m      1y
+├ ○ /nested-obj                       15m      1y
+├ ○ /pass-metadata                    15m      1y
+├ ○ /react-cache-inside               15m      1y
+├ ○ /react-cache-outside
+├ ○ /split                            15m      1y
+└ ○ /split-obj                        15m      1y
+
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+ƒ  (Dynamic)            server-rendered on demand
+

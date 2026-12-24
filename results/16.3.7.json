@@ -1,0 +1,7869 @@
+{
+  "nested": {
+    "name": "nested",
+    "label": "1. nested \"use cache\"",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 12,
+            "ct": 3
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 13,
+            "ct": 3
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 30,
+            "ct": 3
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 12,
+            "ct": 3
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 13,
+            "ct": 3
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 30,
+            "ct": 3
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 102,
+            "ct": 101
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 102,
+            "ct": 101
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 102,
+            "ct": 101
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 103,
+            "ct": 101
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 104,
+            "ct": 101
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 102,
+            "ct": 101
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 106,
+            "ct": 105
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 102,
+            "ct": 101
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 6
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 175,
+            "ct": 174
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 175,
+            "ct": 174
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 175,
+            "ct": 174
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 176,
+            "ct": 174
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 177,
+            "ct": 174
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 175,
+            "ct": 174
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 179,
+            "ct": 178
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 175,
+            "ct": 174
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 6
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 12,
+            "ct": 3
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 13,
+            "ct": 3
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 30,
+            "ct": 3
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 11,
+            "ct": 3
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 275,
+            "ct": 273
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 276,
+            "ct": 273
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 277,
+            "ct": 273
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 4,
+          "total": 5
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 360,
+            "ct": 273
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 276,
+            "ct": 273
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 277,
+            "ct": 273
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 274,
+            "ct": 273
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 423,
+              "ct": 421
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 424,
+              "ct": 421
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 426,
+              "ct": 425
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 423,
+              "ct": 421
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 424,
+              "ct": 421
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 426,
+              "ct": 425
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 423,
+              "ct": 421
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 424,
+              "ct": 421
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 426,
+              "ct": 425
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 422,
+              "ct": 421
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 6
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v3",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 422,
+            "ct": 421
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v3",
+            "serial": 423,
+            "ct": 421
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v3",
+            "serial": 424,
+            "ct": 421
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 422,
+            "ct": 421
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 422,
+            "ct": 421
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 422,
+            "ct": 421
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v3",
+            "serial": 426,
+            "ct": 425
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 422,
+            "ct": 421
+          }
+        },
+        "containsDraftMarker": true
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": false,
+      "dedupeDocuments": true,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": true,
+      "noDraftLeak": false,
+      "requestIsolation": false
+    }
+  },
+  "nested-obj": {
+    "name": "nested-obj",
+    "label": "1b. nested \"use cache\", object argument",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 21,
+            "ct": 8
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 22,
+            "ct": 8
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 32,
+            "ct": 8
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 21,
+            "ct": 8
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 22,
+            "ct": 8
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 32,
+            "ct": 8
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 108,
+            "ct": 107
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 108,
+            "ct": 107
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 108,
+            "ct": 107
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 109,
+            "ct": 107
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 110,
+            "ct": 107
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 108,
+            "ct": 107
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 112,
+            "ct": 111
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 114,
+            "ct": 113
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 3,
+          "draft": {
+            "a": 2,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 5,
+          "publishedTotal": 0,
+          "total": 8
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 181,
+            "ct": 180
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 181,
+            "ct": 180
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 181,
+            "ct": 180
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 182,
+            "ct": 180
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 183,
+            "ct": 180
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 181,
+            "ct": 180
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 185,
+            "ct": 184
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 187,
+            "ct": 186
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 3,
+          "draft": {
+            "a": 2,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 5,
+          "publishedTotal": 0,
+          "total": 8
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 21,
+            "ct": 8
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 22,
+            "ct": 8
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 32,
+            "ct": 8
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 20,
+            "ct": 8
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 280,
+            "ct": 278
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 281,
+            "ct": 278
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 282,
+            "ct": 278
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 4,
+          "total": 5
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 361,
+            "ct": 278
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 281,
+            "ct": 278
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 282,
+            "ct": 278
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 279,
+            "ct": 278
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 429,
+              "ct": 427
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 430,
+              "ct": 427
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 432,
+              "ct": 431
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 434,
+              "ct": 433
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 429,
+              "ct": 427
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 430,
+              "ct": 427
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 432,
+              "ct": 431
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 434,
+              "ct": 433
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 429,
+              "ct": 427
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 430,
+              "ct": 427
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 432,
+              "ct": 431
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 428,
+              "ct": 427
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "upstream": {
+          "contentTypes": 3,
+          "draft": {
+            "a": 2,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 5,
+          "publishedTotal": 0,
+          "total": 8
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v3",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 428,
+            "ct": 427
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v3",
+            "serial": 429,
+            "ct": 427
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v3",
+            "serial": 430,
+            "ct": 427
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 428,
+            "ct": 427
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 428,
+            "ct": 427
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 428,
+            "ct": 427
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v3",
+            "serial": 432,
+            "ct": 431
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 428,
+            "ct": 427
+          }
+        },
+        "containsDraftMarker": true
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": false,
+      "dedupeDocuments": false,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": true,
+      "noDraftLeak": false,
+      "requestIsolation": false
+    }
+  },
+  "react-cache-inside": {
+    "name": "react-cache-inside",
+    "label": "2. React.cache inside \"use cache\"",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 18,
+            "ct": 6
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 19,
+            "ct": 7
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 35,
+            "ct": 31
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 18,
+            "ct": 6
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 19,
+            "ct": 7
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 35,
+            "ct": 31
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 118,
+            "ct": 115
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 118,
+            "ct": 115
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 118,
+            "ct": 115
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 119,
+            "ct": 116
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 120,
+            "ct": 117
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 118,
+            "ct": 115
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 122,
+            "ct": 121
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 118,
+            "ct": 115
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 4,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 8
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 191,
+            "ct": 188
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 191,
+            "ct": 188
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 191,
+            "ct": 188
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 192,
+            "ct": 189
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 193,
+            "ct": 190
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 191,
+            "ct": 188
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 195,
+            "ct": 194
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 191,
+            "ct": 188
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 4,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 8
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 18,
+            "ct": 6
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 19,
+            "ct": 7
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 35,
+            "ct": 31
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 17,
+            "ct": 5
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 287,
+            "ct": 284
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 288,
+            "ct": 285
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 290,
+            "ct": 289
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 4,
+          "draft": {},
+          "published": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 4,
+          "total": 8
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 363,
+            "ct": 362
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 288,
+            "ct": 285
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 290,
+            "ct": 289
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 286,
+            "ct": 283
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 2
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 439,
+              "ct": 436
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 440,
+              "ct": 437
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 442,
+              "ct": 441
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 439,
+              "ct": 436
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 440,
+              "ct": 437
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 442,
+              "ct": 441
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 439,
+              "ct": 436
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 440,
+              "ct": 437
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 442,
+              "ct": 441
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 438,
+              "ct": 435
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "upstream": {
+          "contentTypes": 4,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 8
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v3",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 438,
+            "ct": 435
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v3",
+            "serial": 439,
+            "ct": 436
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v3",
+            "serial": 440,
+            "ct": 437
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 438,
+            "ct": 435
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 438,
+            "ct": 435
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 438,
+            "ct": 435
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v3",
+            "serial": 442,
+            "ct": 441
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 438,
+            "ct": 435
+          }
+        },
+        "containsDraftMarker": true
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": false,
+      "dedupeDocuments": true,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": false,
+      "noDraftLeak": false,
+      "requestIsolation": false
+    }
+  },
+  "react-cache-outside": {
+    "name": "react-cache-outside",
+    "label": "3. React.cache, no \"use cache\"",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 24,
+            "ct": 9
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 25,
+            "ct": 9
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 34,
+            "ct": 9
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 24,
+            "ct": 9
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 25,
+            "ct": 9
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 34,
+            "ct": 9
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 124,
+            "ct": 123
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 124,
+            "ct": 123
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 124,
+            "ct": 123
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 125,
+            "ct": 123
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 126,
+            "ct": 123
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 124,
+            "ct": 123
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 127,
+            "ct": 123
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 124,
+            "ct": 123
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 197,
+            "ct": 196
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 197,
+            "ct": 196
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 197,
+            "ct": 196
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 198,
+            "ct": 196
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 199,
+            "ct": 196
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 197,
+            "ct": 196
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 200,
+            "ct": 196
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 197,
+            "ct": 196
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 24,
+            "ct": 9
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 25,
+            "ct": 9
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 34,
+            "ct": 9
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 23,
+            "ct": 9
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 24,
+            "ct": 9
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 25,
+            "ct": 9
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 34,
+            "ct": 9
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "a": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 364,
+            "ct": 9
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 25,
+            "ct": 9
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 34,
+            "ct": 9
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 446,
+              "ct": 443
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 446,
+              "ct": 443
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 446,
+              "ct": 443
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 447,
+              "ct": 443
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 448,
+              "ct": 443
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 446,
+              "ct": 443
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 452,
+              "ct": 443
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 446,
+              "ct": 443
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 449,
+              "ct": 445
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 449,
+              "ct": 445
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 449,
+              "ct": 445
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 450,
+              "ct": 445
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 451,
+              "ct": 445
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 449,
+              "ct": 445
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 453,
+              "ct": 445
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 449,
+              "ct": 445
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "PUB:a:v2",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 291,
+              "ct": 9
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "PUB:b:v3",
+              "serial": 364,
+              "ct": 9
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "PUB:c:v3",
+              "serial": 444,
+              "ct": 9
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 291,
+              "ct": 9
+            },
+            "content": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 291,
+              "ct": 9
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 291,
+              "ct": 9
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "PUB:e:v1",
+              "serial": 34,
+              "ct": 9
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 291,
+              "ct": 9
+            }
+          },
+          "containsDraftMarker": false
+        },
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {
+            "a": 2,
+            "b": 2,
+            "c": 2,
+            "e": 2
+          },
+          "published": {
+            "c": 1
+          },
+          "draftTotal": 8,
+          "publishedTotal": 1,
+          "total": 11
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 364,
+            "ct": 9
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v3",
+            "serial": 444,
+            "ct": 9
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 34,
+            "ct": 9
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 291,
+            "ct": 9
+          }
+        },
+        "containsDraftMarker": false
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": true,
+      "dedupeDocuments": true,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": true,
+      "noDraftLeak": true,
+      "requestIsolation": true
+    }
+  },
+  "fetch-memo": {
+    "name": "fetch-memo",
+    "label": "4. fetch memoization only",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 27,
+            "ct": 10
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 28,
+            "ct": 10
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 33,
+            "ct": 10
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 27,
+            "ct": 10
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 28,
+            "ct": 10
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 33,
+            "ct": 10
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 129,
+            "ct": 128
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 129,
+            "ct": 128
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 129,
+            "ct": 128
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 130,
+            "ct": 128
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 131,
+            "ct": 128
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 129,
+            "ct": 128
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 132,
+            "ct": 128
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 129,
+            "ct": 128
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 202,
+            "ct": 201
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 202,
+            "ct": 201
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 202,
+            "ct": 201
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 203,
+            "ct": 201
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 204,
+            "ct": 201
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 202,
+            "ct": 201
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 205,
+            "ct": 201
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 202,
+            "ct": 201
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 27,
+            "ct": 10
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 28,
+            "ct": 10
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 33,
+            "ct": 10
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 26,
+            "ct": 10
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 27,
+            "ct": 10
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 28,
+            "ct": 10
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 33,
+            "ct": 10
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "a": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 365,
+            "ct": 10
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 28,
+            "ct": 10
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 33,
+            "ct": 10
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 457,
+              "ct": 454
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 457,
+              "ct": 454
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 457,
+              "ct": 454
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 458,
+              "ct": 454
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 459,
+              "ct": 454
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 457,
+              "ct": 454
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 463,
+              "ct": 454
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 457,
+              "ct": 454
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 460,
+              "ct": 456
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 460,
+              "ct": 456
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 460,
+              "ct": 456
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 461,
+              "ct": 456
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 462,
+              "ct": 456
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 460,
+              "ct": 456
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 464,
+              "ct": 456
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 460,
+              "ct": 456
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "PUB:a:v2",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 292,
+              "ct": 10
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "PUB:b:v3",
+              "serial": 365,
+              "ct": 10
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "PUB:c:v3",
+              "serial": 455,
+              "ct": 10
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 292,
+              "ct": 10
+            },
+            "content": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 292,
+              "ct": 10
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 292,
+              "ct": 10
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "PUB:e:v1",
+              "serial": 33,
+              "ct": 10
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 292,
+              "ct": 10
+            }
+          },
+          "containsDraftMarker": false
+        },
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {
+            "a": 2,
+            "b": 2,
+            "c": 2,
+            "e": 2
+          },
+          "published": {
+            "c": 1
+          },
+          "draftTotal": 8,
+          "publishedTotal": 1,
+          "total": 11
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 365,
+            "ct": 10
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v3",
+            "serial": 455,
+            "ct": 10
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 33,
+            "ct": 10
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 292,
+            "ct": 10
+          }
+        },
+        "containsDraftMarker": false
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": true,
+      "dedupeDocuments": true,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": true,
+      "noDraftLeak": true,
+      "requestIsolation": true
+    }
+  },
+  "pass-metadata": {
+    "name": "pass-metadata",
+    "label": "5. schema passed as argument",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 15,
+            "ct": 4
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 16,
+            "ct": 4
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 29,
+            "ct": 4
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 15,
+            "ct": 4
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 16,
+            "ct": 4
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 29,
+            "ct": 4
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 134,
+            "ct": 133
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 134,
+            "ct": 133
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 134,
+            "ct": 133
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 135,
+            "ct": 133
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 136,
+            "ct": 133
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 134,
+            "ct": 133
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 137,
+            "ct": 133
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 134,
+            "ct": 133
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 207,
+            "ct": 206
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 207,
+            "ct": 206
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 207,
+            "ct": 206
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 208,
+            "ct": 206
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 209,
+            "ct": 206
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 207,
+            "ct": 206
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 210,
+            "ct": 206
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 207,
+            "ct": 206
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 15,
+            "ct": 4
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 16,
+            "ct": 4
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 29,
+            "ct": 4
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 14,
+            "ct": 4
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 295,
+            "ct": 293
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 296,
+            "ct": 293
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 297,
+            "ct": 293
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 4,
+          "total": 5
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 366,
+            "ct": 293
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 296,
+            "ct": 293
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 297,
+            "ct": 293
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 294,
+            "ct": 293
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 467,
+              "ct": 465
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 468,
+              "ct": 465
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 469,
+              "ct": 465
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 467,
+              "ct": 465
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 468,
+              "ct": 465
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 469,
+              "ct": 465
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 467,
+              "ct": 465
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 468,
+              "ct": 465
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 469,
+              "ct": 465
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 466,
+              "ct": 465
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v3",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 466,
+            "ct": 465
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v3",
+            "serial": 467,
+            "ct": 465
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v3",
+            "serial": 468,
+            "ct": 465
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 466,
+            "ct": 465
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 466,
+            "ct": 465
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 466,
+            "ct": 465
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v3",
+            "serial": 469,
+            "ct": 465
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v3",
+            "serial": 466,
+            "ct": 465
+          }
+        },
+        "containsDraftMarker": true
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": true,
+      "dedupeDocuments": true,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": true,
+      "noDraftLeak": false,
+      "requestIsolation": false
+    }
+  },
+  "split": {
+    "name": "split",
+    "label": "6. split published / draft",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 37,
+            "ct": 1
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 38,
+            "ct": 1
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 39,
+            "ct": 1
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 37,
+            "ct": 1
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 38,
+            "ct": 1
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 39,
+            "ct": 1
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 139,
+            "ct": 138
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 139,
+            "ct": 138
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 139,
+            "ct": 138
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 140,
+            "ct": 138
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 141,
+            "ct": 138
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 139,
+            "ct": 138
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 142,
+            "ct": 138
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 139,
+            "ct": 138
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 212,
+            "ct": 211
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 212,
+            "ct": 211
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 212,
+            "ct": 211
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 213,
+            "ct": 211
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 214,
+            "ct": 211
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 212,
+            "ct": 211
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 215,
+            "ct": 211
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 212,
+            "ct": 211
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 37,
+            "ct": 1
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 38,
+            "ct": 1
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 39,
+            "ct": 1
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 2,
+            "ct": 1
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 300,
+            "ct": 298
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 301,
+            "ct": 298
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 302,
+            "ct": 298
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 4,
+          "total": 5
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 367,
+            "ct": 298
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 301,
+            "ct": 298
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 302,
+            "ct": 298
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 473,
+              "ct": 470
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 473,
+              "ct": 470
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 473,
+              "ct": 470
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 474,
+              "ct": 470
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 475,
+              "ct": 470
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 473,
+              "ct": 470
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 479,
+              "ct": 470
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 473,
+              "ct": 470
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 476,
+              "ct": 472
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 476,
+              "ct": 472
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 476,
+              "ct": 472
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 477,
+              "ct": 472
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 478,
+              "ct": 472
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 476,
+              "ct": 472
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 480,
+              "ct": 472
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 476,
+              "ct": 472
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "PUB:a:v2",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 299,
+              "ct": 298
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "PUB:b:v3",
+              "serial": 367,
+              "ct": 298
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "PUB:c:v3",
+              "serial": 471,
+              "ct": 298
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 299,
+              "ct": 298
+            },
+            "content": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 299,
+              "ct": 298
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 299,
+              "ct": 298
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "PUB:e:v2",
+              "serial": 302,
+              "ct": 298
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 299,
+              "ct": 298
+            }
+          },
+          "containsDraftMarker": false
+        },
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {
+            "a": 2,
+            "b": 2,
+            "c": 2,
+            "e": 2
+          },
+          "published": {
+            "c": 1
+          },
+          "draftTotal": 8,
+          "publishedTotal": 1,
+          "total": 11
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 367,
+            "ct": 298
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v3",
+            "serial": 471,
+            "ct": 298
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 302,
+            "ct": 298
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 299,
+            "ct": 298
+          }
+        },
+        "containsDraftMarker": false
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": true,
+      "dedupeDocuments": true,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": true,
+      "noDraftLeak": true,
+      "requestIsolation": true
+    }
+  },
+  "split-obj": {
+    "name": "split-obj",
+    "label": "6b. split published / draft, object argument",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 41,
+            "ct": 36
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 42,
+            "ct": 36
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 43,
+            "ct": 36
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 41,
+            "ct": 36
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 42,
+            "ct": 36
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 43,
+            "ct": 36
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v1",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 144,
+            "ct": 143
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 144,
+            "ct": 143
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 144,
+            "ct": 143
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 145,
+            "ct": 143
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 146,
+            "ct": 143
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 144,
+            "ct": 143
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 147,
+            "ct": 143
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 144,
+            "ct": 143
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": "DRAFT:a:v2",
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 217,
+            "ct": 216
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 217,
+            "ct": 216
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 217,
+            "ct": 216
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 218,
+            "ct": 216
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 219,
+            "ct": 216
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 217,
+            "ct": 216
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 220,
+            "ct": 216
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 217,
+            "ct": 216
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v1",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 41,
+            "ct": 36
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 42,
+            "ct": 36
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 43,
+            "ct": 36
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 40,
+            "ct": 36
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 305,
+            "ct": 303
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 306,
+            "ct": 303
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 307,
+            "ct": 303
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 4,
+          "total": 5
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 368,
+            "ct": 303
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 306,
+            "ct": 303
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 307,
+            "ct": 303
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {
+            "b": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 1
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 484,
+              "ct": 481
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 484,
+              "ct": 481
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 484,
+              "ct": 481
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 485,
+              "ct": 481
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 486,
+              "ct": 481
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 484,
+              "ct": 481
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 490,
+              "ct": 481
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 484,
+              "ct": 481
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": "DRAFT:a:v3",
+          "slots": {
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 487,
+              "ct": 483
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 487,
+              "ct": 483
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 487,
+              "ct": 483
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 488,
+              "ct": 483
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 489,
+              "ct": 483
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 487,
+              "ct": 483
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 491,
+              "ct": 483
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 487,
+              "ct": 483
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": "PUB:a:v2",
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 304,
+              "ct": 303
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "PUB:b:v3",
+              "serial": 368,
+              "ct": 303
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "PUB:c:v3",
+              "serial": 482,
+              "ct": 303
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 304,
+              "ct": 303
+            },
+            "content": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 304,
+              "ct": 303
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 304,
+              "ct": 303
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "PUB:e:v2",
+              "serial": 307,
+              "ct": 303
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "PUB:a:v2",
+              "serial": 304,
+              "ct": 303
+            }
+          },
+          "containsDraftMarker": false
+        },
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {
+            "a": 2,
+            "b": 2,
+            "c": 2,
+            "e": 2
+          },
+          "published": {
+            "c": 1
+          },
+          "draftTotal": 8,
+          "publishedTotal": 1,
+          "total": 11
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": "PUB:a:v2",
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 368,
+            "ct": 303
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v3",
+            "serial": 482,
+            "ct": 303
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 307,
+            "ct": 303
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 304,
+            "ct": 303
+          }
+        },
+        "containsDraftMarker": false
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": true,
+      "dedupeDocuments": true,
+      "distinctIds": true,
+      "persistentPublished": true,
+      "tagInvalidation": true,
+      "noDraftLeak": true,
+      "requestIsolation": true
+    }
+  },
+  "control-global-map": {
+    "name": "control-global-map",
+    "label": "control: module-level Map",
+    "draftFirst": true,
+    "runs": {
+      "draft0": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 4,
+          "publishedTotal": 0,
+          "total": 5
+        }
+      },
+      "published1": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v1",
+              "serial": 46,
+              "ct": 44
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v1",
+              "serial": 47,
+              "ct": 44
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v1",
+              "serial": 48,
+              "ct": 44
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v1",
+              "serial": 46,
+              "ct": 44
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v1",
+              "serial": 47,
+              "ct": 44
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v1",
+              "serial": 48,
+              "ct": 44
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v1",
+              "serial": 46,
+              "ct": 44
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v1",
+              "serial": 47,
+              "ct": 44
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v1",
+              "serial": 48,
+              "ct": 44
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v1",
+              "serial": 45,
+              "ct": 44
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "upstream": {
+          "contentTypes": 0,
+          "draft": {},
+          "published": {},
+          "draftTotal": 0,
+          "publishedTotal": 0,
+          "total": 0
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 46,
+            "ct": 44
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 47,
+            "ct": 44
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 48,
+            "ct": 44
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 45,
+            "ct": 44
+          }
+        },
+        "containsDraftMarker": true
+      }
+    },
+    "criteria": {
+      "freshDraft": false,
+      "dedupeMetadata": false,
+      "dedupeDocuments": false,
+      "distinctIds": true,
+      "persistentPublished": false,
+      "tagInvalidation": false,
+      "noDraftLeak": false,
+      "requestIsolation": false
+    }
+  },
+  "control-no-dedupe": {
+    "name": "control-no-dedupe",
+    "label": "control: no deduplication",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 61,
+            "ct": 55
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 62,
+            "ct": 56
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 63,
+            "ct": 57
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 64,
+            "ct": 58
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 65,
+            "ct": 59
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 66,
+            "ct": 60
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 69,
+            "ct": 68
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 72,
+            "ct": 71
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 16,
+          "draft": {},
+          "published": {
+            "a": 5,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 8,
+          "total": 24
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 85,
+            "ct": 79
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v1",
+            "serial": 86,
+            "ct": 80
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v1",
+            "serial": 87,
+            "ct": 81
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 88,
+            "ct": 82
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 89,
+            "ct": 83
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 90,
+            "ct": 84
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v1",
+            "serial": 93,
+            "ct": 92
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 96,
+            "ct": 95
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 16,
+          "draft": {},
+          "published": {
+            "a": 5,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 8,
+          "total": 24
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 160,
+            "ct": 154
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v1",
+            "serial": 161,
+            "ct": 155
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v1",
+            "serial": 162,
+            "ct": 156
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 163,
+            "ct": 157
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 164,
+            "ct": 158
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 165,
+            "ct": 159
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v1",
+            "serial": 168,
+            "ct": 167
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 171,
+            "ct": 170
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 16,
+          "draft": {
+            "a": 5,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 8,
+          "publishedTotal": 0,
+          "total": 24
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 233,
+            "ct": 227
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:b:v2",
+            "serial": 234,
+            "ct": 228
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:c:v2",
+            "serial": 235,
+            "ct": 229
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 236,
+            "ct": 230
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 237,
+            "ct": 231
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 238,
+            "ct": 232
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:e:v2",
+            "serial": 241,
+            "ct": 240
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 244,
+            "ct": 243
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 16,
+          "draft": {
+            "a": 5,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "published": {},
+          "draftTotal": 8,
+          "publishedTotal": 0,
+          "total": 24
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 257,
+            "ct": 251
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 258,
+            "ct": 252
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 259,
+            "ct": 253
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 260,
+            "ct": 254
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 261,
+            "ct": 255
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 262,
+            "ct": 256
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 265,
+            "ct": 264
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 268,
+            "ct": 267
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 16,
+          "draft": {},
+          "published": {
+            "a": 5,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 8,
+          "total": 24
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 344,
+            "ct": 338
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v2",
+            "serial": 345,
+            "ct": 339
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v2",
+            "serial": 346,
+            "ct": 340
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 347,
+            "ct": 341
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 348,
+            "ct": 342
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 349,
+            "ct": 343
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v2",
+            "serial": 352,
+            "ct": 351
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 355,
+            "ct": 354
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 32,
+          "draft": {},
+          "published": {
+            "a": 10,
+            "b": 2,
+            "c": 2,
+            "e": 2
+          },
+          "draftTotal": 0,
+          "publishedTotal": 16,
+          "total": 48
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 405,
+            "ct": 399
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 406,
+            "ct": 400
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v3",
+            "serial": 407,
+            "ct": 401
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 408,
+            "ct": 402
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 409,
+            "ct": 403
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 410,
+            "ct": 404
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v3",
+            "serial": 413,
+            "ct": 412
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 416,
+            "ct": 415
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 32,
+          "draft": {},
+          "published": {
+            "b": 2,
+            "a": 10,
+            "c": 2,
+            "e": 2
+          },
+          "draftTotal": 0,
+          "publishedTotal": 16,
+          "total": 48
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 528,
+              "ct": 510
+            },
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 529,
+              "ct": 511
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 530,
+              "ct": 512
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 531,
+              "ct": 513
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 532,
+              "ct": 514
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 533,
+              "ct": 515
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 552,
+              "ct": 549
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 561,
+              "ct": 558
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 540,
+              "ct": 522
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:b:v3",
+              "serial": 541,
+              "ct": 523
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:c:v3",
+              "serial": 542,
+              "ct": 524
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 543,
+              "ct": 525
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 544,
+              "ct": 526
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 545,
+              "ct": 527
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:e:v3",
+              "serial": 554,
+              "ct": 551
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 563,
+              "ct": 560
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 534,
+              "ct": 516
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "PUB:b:v3",
+              "serial": 535,
+              "ct": 517
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "PUB:c:v3",
+              "serial": 536,
+              "ct": 518
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 537,
+              "ct": 519
+            },
+            "content": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 538,
+              "ct": 520
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 539,
+              "ct": 521
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "PUB:e:v3",
+              "serial": 553,
+              "ct": 550
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 562,
+              "ct": 559
+            }
+          },
+          "containsDraftMarker": false
+        },
+        "upstream": {
+          "contentTypes": 48,
+          "draft": {
+            "b": 2,
+            "a": 10,
+            "c": 2,
+            "e": 2
+          },
+          "published": {
+            "a": 5,
+            "b": 1,
+            "c": 1,
+            "e": 1
+          },
+          "draftTotal": 16,
+          "publishedTotal": 8,
+          "total": 72
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 600,
+            "ct": 594
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:b:v3",
+            "serial": 601,
+            "ct": 595
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:c:v3",
+            "serial": 602,
+            "ct": 596
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 603,
+            "ct": 597
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 604,
+            "ct": 598
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 605,
+            "ct": 599
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:e:v3",
+            "serial": 608,
+            "ct": 607
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 611,
+            "ct": 610
+          }
+        },
+        "containsDraftMarker": false
+      }
+    },
+    "criteria": {
+      "freshDraft": true,
+      "dedupeMetadata": false,
+      "dedupeDocuments": false,
+      "distinctIds": true,
+      "persistentPublished": false,
+      "tagInvalidation": false,
+      "noDraftLeak": true,
+      "requestIsolation": true
+    }
+  },
+  "control-key-collision": {
+    "name": "control-key-collision",
+    "label": "control: memo key ignores the id",
+    "runs": {
+      "published1": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 98,
+            "ct": 97
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 2
+        }
+      },
+      "published2": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v1",
+            "serial": 100,
+            "ct": 99
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 2
+        }
+      },
+      "draft1": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v1",
+            "serial": 173,
+            "ct": 172
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1
+          },
+          "published": {},
+          "draftTotal": 1,
+          "publishedTotal": 0,
+          "total": 2
+        }
+      },
+      "draft2": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          },
+          "content": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "DRAFT:a:v2",
+            "serial": 270,
+            "ct": 269
+          }
+        },
+        "containsDraftMarker": true,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {
+            "a": 1
+          },
+          "published": {},
+          "draftTotal": 1,
+          "publishedTotal": 0,
+          "total": 2
+        }
+      },
+      "published3": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 272,
+            "ct": 271
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 1,
+          "draft": {},
+          "published": {
+            "a": 1
+          },
+          "draftTotal": 0,
+          "publishedTotal": 1,
+          "total": 2
+        }
+      },
+      "published4": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v2",
+            "serial": 359,
+            "ct": 358
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {},
+          "published": {
+            "a": 2
+          },
+          "draftTotal": 0,
+          "publishedTotal": 2,
+          "total": 4
+        }
+      },
+      "published5": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 420,
+            "ct": 419
+          }
+        },
+        "containsDraftMarker": false,
+        "upstream": {
+          "contentTypes": 2,
+          "draft": {},
+          "published": {
+            "a": 2
+          },
+          "draftTotal": 0,
+          "publishedTotal": 2,
+          "total": 4
+        }
+      },
+      "concurrent": {
+        "draftA": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 615,
+              "ct": 612
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "draftB": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            },
+            "content": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "DRAFT:a:v3",
+              "serial": 617,
+              "ct": 614
+            }
+          },
+          "containsDraftMarker": true
+        },
+        "anonymous": {
+          "status": 200,
+          "metadataTitle": null,
+          "slots": {
+            "menu-1": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            },
+            "menu-2": {
+              "doc": "b",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            },
+            "menu-3": {
+              "doc": "c",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            },
+            "menu-4": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            },
+            "content": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            },
+            "late-1": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            },
+            "late-2": {
+              "doc": "e",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            },
+            "late-3": {
+              "doc": "a",
+              "title": "PUB:a:v3",
+              "serial": 616,
+              "ct": 613
+            }
+          },
+          "containsDraftMarker": false
+        },
+        "upstream": {
+          "contentTypes": 3,
+          "draft": {
+            "a": 2
+          },
+          "published": {
+            "a": 1
+          },
+          "draftTotal": 2,
+          "publishedTotal": 1,
+          "total": 6
+        }
+      },
+      "afterBurst": {
+        "status": 200,
+        "metadataTitle": null,
+        "slots": {
+          "menu-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          },
+          "menu-2": {
+            "doc": "b",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          },
+          "menu-3": {
+            "doc": "c",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          },
+          "menu-4": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          },
+          "content": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          },
+          "late-1": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          },
+          "late-2": {
+            "doc": "e",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          },
+          "late-3": {
+            "doc": "a",
+            "title": "PUB:a:v3",
+            "serial": 621,
+            "ct": 620
+          }
+        },
+        "containsDraftMarker": false
+      }
+    },
+    "criteria": {
+      "freshDraft": false,
+      "dedupeMetadata": true,
+      "dedupeDocuments": false,
+      "distinctIds": false,
+      "persistentPublished": false,
+      "tagInvalidation": false,
+      "noDraftLeak": true,
+      "requestIsolation": false
+    }
+  }
+}

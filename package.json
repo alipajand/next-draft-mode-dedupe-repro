@@ -1,0 +1,17 @@
+{
+  "name": "next-draft-mode-dedupe-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mock": "node mock-strapi/server.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "verify": "node scripts/run-version.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
