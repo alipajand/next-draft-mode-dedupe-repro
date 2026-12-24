@@ -1,0 +1,58 @@
+{
+  "cachedParents": {
+    "status": 200,
+    "upstream": {
+      "contentTypes": 2,
+      "draft": {
+        "a": 2
+      },
+      "published": {},
+      "draftTotal": 2,
+      "publishedTotal": 0,
+      "total": 4,
+      "firstSerial": 649,
+      "lastSerial": 652
+    }
+  },
+  "routeHandler": {
+    "status": 200,
+    "body": "{\"titles\":[\"DRAFT:a:v3\",\"DRAFT:a:v3\"]}",
+    "upstream": {
+      "contentTypes": 2,
+      "draft": {
+        "a": 2
+      },
+      "published": {},
+      "draftTotal": 2,
+      "publishedTotal": 0,
+      "total": 4,
+      "firstSerial": 653,
+      "lastSerial": 656
+    }
+  },
+  "memoKeys": {
+    "string": "89753e47-4481-4c7c-a6e2-4392d1369e59",
+    "string-again": "89753e47-4481-4c7c-a6e2-4392d1369e59",
+    "undefined": "f8347e56-787f-4ca4-aa1d-7ff2db288dc7",
+    "null": "f6606b32-c415-457f-a578-b6e2251966ac",
+    "nan": "6a9a59ee-3050-45cd-99f4-426f504e63da",
+    "nan-again": "6a9a59ee-3050-45cd-99f4-426f504e63da",
+    "infinity": "e19cac94-e003-4b26-9d93-1a4901c2fa0b",
+    "number": "18400b15-2ce3-4577-a61d-295ebb029365",
+    "numeric-string": "6af9bbcb-3afb-4a31-8b48-23957a9eed43",
+    "bigint": "955dc141-9625-4a21-8776-c116df3cca26",
+    "bigint-again": "955dc141-9625-4a21-8776-c116df3cca26",
+    "date": "cd539f2b-a4f1-4c31-860b-1f092393e5e9",
+    "date-as-string": "a380ef7b-089c-4482-bce1-43c5a61f5bcf",
+    "object": "22e78d16-a192-4bef-bf79-b0e04016cbcc",
+    "equal-object": "6bcf25ba-abdd-4134-b990-5c2e57bc5883",
+    "circular": "ae13eab9-8803-41c9-9051-4f9111e1958b",
+    "circular-again": "ae13eab9-8803-41c9-9051-4f9111e1958b",
+    "throws": "error:6c256ad1-88ea-42d1-a478-37afe7f1f850",
+    "throws-again": "error:6c256ad1-88ea-42d1-a478-37afe7f1f850",
+    "rejects": "error:1e469b47-0ca5-430e-b055-2904dd1bbabf",
+    "rejects-again": "error:1e469b47-0ca5-430e-b055-2904dd1bbabf",
+    "concurrent-1": "2f57d942-da3b-4c12-9274-01217658d594",
+    "concurrent-2": "2f57d942-da3b-4c12-9274-01217658d594"
+  }
+}

@@ -1,0 +1,38 @@
+▶ recommended strategy (split)
+  ✔ fresh draft content on every preview request (0.93525ms)
+  ✔ one metadata request per draft render (0.072958ms)
+  ✔ one request per document per draft render (0.053375ms)
+  ✔ distinct document ids resolve to their own content (0.084666ms)
+  ✔ published content stays persistently cached (0.079417ms)
+  ✔ revalidating a tag refreshes exactly that document (0.068875ms)
+  ✔ no draft content in anonymous responses (0.049541ms)
+  ✔ simultaneous requests are isolated (0.059042ms)
+  ✔ a draft render costs exactly 1 metadata + 4 document requests (0.845083ms)
+  ✔ generateMetadata() sees the same draft as the page (0.085333ms)
+  ✔ the same holds behind a public function that takes an options object (0.156ms)
+  ✔ the simultaneous requests really overlapped (0.074417ms)
+  ✔ two simultaneous previews cost exactly twice one preview (0.116ms)
+✔ recommended strategy (split) (36044.305291ms)
+▶ known limits of the recommended strategy
+  ✔ called inside two cached parents: one fetch per parent (0.118708ms)
+  ✔ called twice in a Route Handler: no memoization (0.095292ms)
+✔ known limits of the recommended strategy (0.392834ms)
+▶ draftAware() argument matching
+  ✔ equal primitives share one call, sequentially and concurrently (0.321625ms)
+  ✔ different primitives never share a call (0.091667ms)
+  ✔ objects match by identity, not by content (0.090167ms)
+  ✔ a failure is memoized for the render, thrown or rejected (0.06075ms)
+✔ draftAware() argument matching (0.696125ms)
+▶ negative controls
+  ✔ missing deduplication is detected (0.080209ms)
+  ✔ a memo key that ignores the document id is detected (0.044167ms)
+  ✔ a process-global cache is detected (0.04625ms)
+✔ negative controls (0.261458ms)
+ℹ tests 22
+ℹ suites 4
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 36125.513417

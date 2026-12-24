@@ -1,0 +1,58 @@
+{
+  "cachedParents": {
+    "status": 200,
+    "upstream": {
+      "contentTypes": 2,
+      "draft": {
+        "a": 2
+      },
+      "published": {},
+      "draftTotal": 2,
+      "publishedTotal": 0,
+      "total": 4,
+      "firstSerial": 649,
+      "lastSerial": 652
+    }
+  },
+  "routeHandler": {
+    "status": 200,
+    "body": "{\"titles\":[\"DRAFT:a:v3\",\"DRAFT:a:v3\"]}",
+    "upstream": {
+      "contentTypes": 2,
+      "draft": {
+        "a": 2
+      },
+      "published": {},
+      "draftTotal": 2,
+      "publishedTotal": 0,
+      "total": 4,
+      "firstSerial": 653,
+      "lastSerial": 656
+    }
+  },
+  "memoKeys": {
+    "string": "a17e92ed-9bba-4b31-ab7a-da1d3b15c477",
+    "string-again": "a17e92ed-9bba-4b31-ab7a-da1d3b15c477",
+    "undefined": "0ba30f6f-720f-46cd-aa2a-5d3b2bdfceb9",
+    "null": "7ea3f55f-561a-43d6-82e2-8bc851f574f3",
+    "nan": "6b0ca37a-cda4-4ef2-8f4f-8b09d0ed2176",
+    "nan-again": "6b0ca37a-cda4-4ef2-8f4f-8b09d0ed2176",
+    "infinity": "39415618-3ea4-4690-909d-8eb7f5dc6bcb",
+    "number": "c8e5fe10-f505-4880-a9bb-32ddf14cc51e",
+    "numeric-string": "b74a8fba-faac-4a02-81b5-eef3411447bf",
+    "bigint": "4fecb6e3-9e39-41df-bdad-78f4d26ebbb0",
+    "bigint-again": "4fecb6e3-9e39-41df-bdad-78f4d26ebbb0",
+    "date": "6776dde3-0d90-434b-ad88-df60ff4b1719",
+    "date-as-string": "5c7121e0-0ca0-4d69-a27b-b851a1b7391d",
+    "object": "a2235db7-72fe-4b99-ba15-900d73696e95",
+    "equal-object": "0f5e0e00-9f11-4210-8069-400b86e0d100",
+    "circular": "a83ed497-01b0-4489-89d0-05d7ea688c28",
+    "circular-again": "a83ed497-01b0-4489-89d0-05d7ea688c28",
+    "throws": "error:1cea6430-06ea-45ff-839b-5b4d0aaa75af",
+    "throws-again": "error:1cea6430-06ea-45ff-839b-5b4d0aaa75af",
+    "rejects": "error:8d8a3aeb-c788-4060-ab57-5770a3a77fcd",
+    "rejects-again": "error:8d8a3aeb-c788-4060-ab57-5770a3a77fcd",
+    "concurrent-1": "a4cd53d2-5d61-49d9-a4fb-fc93123ee2f8",
+    "concurrent-2": "a4cd53d2-5d61-49d9-a4fb-fc93123ee2f8"
+  }
+}

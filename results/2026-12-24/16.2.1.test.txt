@@ -1,0 +1,38 @@
+▶ recommended strategy (split)
+  ✔ fresh draft content on every preview request (0.809334ms)
+  ✔ one metadata request per draft render (0.100916ms)
+  ✔ one request per document per draft render (0.062458ms)
+  ✔ distinct document ids resolve to their own content (0.058917ms)
+  ✔ published content stays persistently cached (0.054875ms)
+  ✔ revalidating a tag refreshes exactly that document (0.058375ms)
+  ✔ no draft content in anonymous responses (0.06375ms)
+  ✔ simultaneous requests are isolated (0.077125ms)
+  ✔ a draft render costs exactly 1 metadata + 4 document requests (0.964167ms)
+  ✔ generateMetadata() sees the same draft as the page (0.107417ms)
+  ✔ the same holds behind a public function that takes an options object (0.173416ms)
+  ✔ the simultaneous requests really overlapped (0.06775ms)
+  ✔ two simultaneous previews cost exactly twice one preview (0.079167ms)
+✔ recommended strategy (split) (36637.779875ms)
+▶ known limits of the recommended strategy
+  ✔ called inside two cached parents: one fetch per parent (0.085833ms)
+  ﹣ called twice in a Route Handler: no memoization (0.092958ms) # this Next.js version does not apply Draft Mode here
+✔ known limits of the recommended strategy (0.320833ms)
+▶ draftAware() argument matching
+  ✔ equal primitives share one call, sequentially and concurrently (0.314209ms)
+  ✔ different primitives never share a call (0.0985ms)
+  ✔ objects match by identity, not by content (0.114958ms)
+  ✔ a failure is memoized for the render, thrown or rejected (0.073333ms)
+✔ draftAware() argument matching (0.735959ms)
+▶ negative controls
+  ✔ missing deduplication is detected (0.084958ms)
+  ✔ a memo key that ignores the document id is detected (0.043625ms)
+  ✔ a process-global cache is detected (0.050084ms)
+✔ negative controls (0.27125ms)
+ℹ tests 22
+ℹ suites 4
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 36700.426458
