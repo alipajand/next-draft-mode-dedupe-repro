@@ -67,6 +67,11 @@ function parseSlots(html) {
   return slots
 }
 
+function parseProbes(html) {
+  const pattern = /<li data-probe="([^"]+)" data-token="([^"]+)"/g
+  return Object.fromEntries([...html.matchAll(pattern)].map(([, name, token]) => [name, token]))
+}
+
 async function get(path, cookie) {
   const res = await fetch(APP + path, {
     headers: cookie ? { cookie } : {},
@@ -79,14 +84,21 @@ async function get(path, cookie) {
     // Set by generateMetadata(), a further consumer of document `a`.
     metadataTitle: html.match(/<title>([^<]*)<\/title>/)?.[1] ?? null,
     slots: parseSlots(html),
+    probes: parseProbes(html),
     containsDraftMarker: html.includes('DRAFT'),
   }
 }
 
+// `reset` also empties the mock's request log, so afterwards the log holds
+// exactly the upstream requests this measurement caused, in arrival order.
 async function measured(request) {
   await mock('/__admin/reset')
   const response = await request()
-  return { ...response, upstream: summarize(await settledCounters()) }
+  const upstream = summarize(await settledCounters())
+  const { log } = await mock('/__admin/counters', 'GET')
+  upstream.firstSerial = log.length ? log[0].serial : null
+  upstream.lastSerial = log.length ? log.at(-1).serial : null
+  return { ...response, upstream }
 }
 
 async function draftCookie() {
@@ -183,8 +195,37 @@ export async function evaluateAll(strategies = STRATEGIES) {
   return Object.fromEntries(
     strategies.map((strategy) => [
       strategy.name,
-      { ...strategy, runs: runs[strategy.name], criteria: judge(runs[strategy.name]) },
+      {
+        ...strategy,
+        runs: runs[strategy.name],
+        criteria: judge(runs[strategy.name]),
+        burstOverlapped: burstOverlapped(runs[strategy.name].concurrent),
+      },
     ])
+  )
+}
+
+// Every upstream response a rendered page was built from.
+const serials = (response) =>
+  new Set(Object.values(response.slots).flatMap(({ serial, ct }) => [serial, ct]))
+
+// The isolation criteria mean nothing unless the three requests of the burst
+// were in flight together. The mock numbers its responses in the order the
+// requests arrive, so overlap shows as interleaved serials: each preview's
+// first request precedes the other's last, and the anonymous request fetched
+// something in between. Only responses fetched during the burst count; a page
+// assembled from older responses proves nothing about timing.
+function burstOverlapped({ draftA, draftB, anonymous, upstream }) {
+  const { firstSerial, lastSerial } = upstream
+  if (firstSerial === null) return false
+  const during = (response) =>
+    [...serials(response)].filter((serial) => serial >= firstSerial && serial <= lastSerial)
+  const [a, b, other] = [during(draftA), during(draftB), during(anonymous)]
+  if (!a.length || !b.length || !other.length) return false
+  return (
+    Math.min(...a) < Math.max(...b) &&
+    Math.min(...b) < Math.max(...a) &&
+    other.some((serial) => serial > Math.min(...a, ...b) && serial < Math.max(...a, ...b))
   )
 }
 
@@ -205,8 +246,6 @@ function judge(run) {
     run.concurrent.draftA,
     run.concurrent.draftB,
   ]
-  const serials = (response) =>
-    new Set(Object.values(response.slots).flatMap(({ serial, ct }) => [serial, ct]))
   const overlap = (a, b) => [...serials(a)].some((value) => serials(b).has(value))
 
   return {
@@ -274,5 +313,8 @@ export async function evaluateLimits() {
   return {
     cachedParents: await probe('/limits/cached-parents'),
     routeHandler: await probe('/api/limits/route-handler'),
+    // No upstream traffic: which calls shared one execution of the draft
+    // function, read from the tokens the page renders.
+    memoKeys: (await get('/limits/memo-keys', cookie)).probes,
   }
 }

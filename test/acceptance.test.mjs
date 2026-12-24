@@ -52,12 +52,18 @@ describe(`recommended strategy (${RECOMMENDED})`, () => {
     assert.equal(draft2.metadataTitle, 'DRAFT:a:v2')
   })
 
-  test('the same holds when callers pass a fresh object each time', () => {
+  test('the same holds behind a public function that takes an options object', () => {
     const { criteria, runs } = results['split-obj']
     const { persistentPublished, tagInvalidation, ...requestScoped } = criteria
     assert.deepEqual(new Set(Object.values(requestScoped)), new Set([true]))
     if (production) assert.ok(persistentPublished && tagInvalidation)
     assert.equal(runs.draft1.upstream.total, 5)
+  })
+
+  test('the simultaneous requests really overlapped', () => {
+    // Otherwise the isolation criterion above would have passed untested.
+    assert.equal(results[RECOMMENDED].burstOverlapped, true)
+    assert.equal(results['split-obj'].burstOverlapped, true)
   })
 
   test('two simultaneous previews cost exactly twice one preview', productionOnly, () => {
@@ -87,6 +93,50 @@ describe('known limits of the recommended strategy', () => {
     }
     assert.equal(limits.routeHandler.upstream.contentTypes, 2)
     assert.equal(limits.routeHandler.upstream.draft.a, 2)
+  })
+})
+
+// How draftAware() matches arguments. The first version of the helper keyed
+// its memo by JSON.stringify(args): undefined, null, NaN and Infinity were one
+// entry, a Date shared an entry with its ISO string, BigInt and circular
+// arguments threw, and a thrown error was not memoized.
+describe('draftAware() argument matching', () => {
+  const token = (name) => {
+    const value = limits.memoKeys[name]
+    assert.ok(value, `no token rendered for "${name}"`)
+    return value
+  }
+  const shared = (a, b) => assert.equal(token(a), token(b), `${a} and ${b} should share one call`)
+  const separate = (a, b) => assert.notEqual(token(a), token(b), `${a} and ${b} must not share a call`)
+  const succeeded = (name) => assert.doesNotMatch(token(name), /^error:/, `${name} failed`)
+
+  test('equal primitives share one call, sequentially and concurrently', () => {
+    shared('string', 'string-again')
+    shared('nan', 'nan-again')
+    shared('bigint', 'bigint-again')
+    shared('concurrent-1', 'concurrent-2')
+    for (const name of ['string', 'nan', 'bigint', 'concurrent-1']) succeeded(name)
+  })
+
+  test('different primitives never share a call', () => {
+    const names = ['undefined', 'null', 'nan', 'infinity', 'number', 'numeric-string', 'string']
+    for (const name of names) succeeded(name)
+    assert.equal(new Set(names.map(token)).size, names.length)
+  })
+
+  test('objects match by identity, not by content', () => {
+    separate('date', 'date-as-string')
+    separate('object', 'equal-object')
+    shared('circular', 'circular-again')
+    for (const name of ['date', 'object', 'circular']) succeeded(name)
+  })
+
+  test('a failure is memoized for the render, thrown or rejected', () => {
+    assert.match(token('throws'), /^error:/)
+    assert.match(token('rejects'), /^error:/)
+    shared('throws', 'throws-again')
+    shared('rejects', 'rejects-again')
+    separate('throws', 'rejects')
   })
 })
 
